@@ -9,7 +9,7 @@ redirect_from:
 
 I am a Ph.D. student in Transportation Engineering in the Department of Civil and Environmental Engineering at the **University of California, Berkeley**, advised by **Prof. Raja Sengupta** in the [Aviation Innovation Research (AIR) Lab](https://air.berkeley.edu). I also received my M.S. there. My research focuses on Urban Air Mobility (UAM) and drones (UAVs). I mainly use operations research and optimization methods, together with machine learning.
 
-Before Berkeley, I studied Air Transportation (minor in Logistics) at **Korea Aerospace University**, where I worked at the Transportation and Logistics Research Center. I also hold an Air Traffic Controller license in South Korea.
+Before Berkeley, I studied Air Transportation (minor in Logistics) at **Korea Aerospace University**, where I worked at the Transportation and Logistics Research Center. I also hold an Air Traffic Controller license in South Korea and an FAA Part 107 Remote Pilot Certificate.
 
 Research interests
 ------

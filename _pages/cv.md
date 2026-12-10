@@ -50,6 +50,7 @@ Teaching
 
 Licenses
 ======
+* FAA Part 107 Remote Pilot Certificate (small UAS)
 * Air Traffic Controller (South Korea)
 * Transportation Engineer F.E. (South Korea)
 
