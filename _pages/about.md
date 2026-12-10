@@ -31,9 +31,9 @@ Past projects
 
 News
 ------
-- **2026** · Started my Ph.D. at UC Berkeley CEE, advised by Prof. Raja Sengupta.
-- **2026** · Our vertiport EMS paper was published in *Transportation Research Record* ([DOI](https://doi.org/10.1177/03611981261506331)).
-- **2026** · Presented our vertiport EMS paper at the TRB Annual Meeting, supported by an ITS Berkeley travel grant.
-- **2026** · New preprint on aircraft and fleet sizing for Regional Air Mobility ([arXiv](https://arxiv.org/abs/2605.25456)).
-- **2025** · President's Award, Korean Society of Transportation.
-- **2025** · Joined UC Berkeley CEE (Transportation).
+- **Nov 2026** · Our vertiport EMS paper was published in *Transportation Research Record* ([DOI](https://doi.org/10.1177/03611981261506331)).
+- **Aug 2026** · Started my Ph.D. at UC Berkeley CEE, advised by Prof. Raja Sengupta.
+- **May 2026** · New preprint on aircraft and fleet sizing for Regional Air Mobility ([arXiv](https://arxiv.org/abs/2605.25456)).
+- **Jan 2026** · Presented our vertiport EMS paper at the TRB Annual Meeting, supported by an ITS Berkeley travel grant.
+- **Aug 2025** · Joined UC Berkeley CEE (Transportation).
+- **Jan 2025** · President's Award, Korean Society of Transportation.
